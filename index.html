@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Learning Platform</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body class="bg-white font-sans text-slate-900">
+
+  <!-- Header / Navbar -->
+  <header class="sticky top-0 z-50 bg-amber-50">
+    <div class="relative mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-4">
+      <a href="#" class="text-2xl font-extrabold text-blue-500">Edu<span class="text-amber-400">Com</span></a>
+      <button id="menu-btn" type="button" class="text-2xl text-slate-700 md:hidden" aria-label="Menu"
+        aria-controls="menu" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <div id="menu"
+        class="absolute left-5 right-5 top-full hidden flex-col items-center gap-4 rounded-xl bg-white p-5 shadow-xl md:static md:contents">
+        <nav class="order-last w-full md:order-none md:w-auto">
+          <ul class="flex flex-col items-center justify-center gap-4 text-sm font-medium md:flex-row md:gap-6">
+            <li><a href="#">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#">Teachers</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="#"
+          class="inline-block rounded-full bg-blue-500 px-6 py-3 font-semibold text-white transition hover:bg-blue-600">Sign
+          In</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="bg-amber-50">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 py-16 md:grid-cols-2">
+        <div>
+          <h1 class="text-4xl font-extrabold tracking-tight md:text-6xl">A New Way Of Digital Literacy</h1>
+          <p class="mt-5 text-lg text-slate-600">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Saepe aperiam
+            repellendus atque laborum architecto voluptate illum, corporis inventore? .</p>
+          <div class="mt-8 flex items-center gap-4">
+            <a href="#"
+              class="inline-block rounded-full bg-blue-500 px-6 py-3 font-semibold text-white transition hover:bg-blue-600">Get
+              Started</a>
+            <button type="button" class="h-12 w-12 rounded-full bg-amber-400 hover:bg-amber-300"
+              aria-label="Play intro video"><i class="fa-solid fa-circle-play text-white"></i></button>
+          </div>
+          <ul class="mt-6 flex flex-wrap gap-x-4 gap-y-2 text-sm text-slate-600">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-xs text-blue-500"
+                aria-hidden="true"></i>Feature one</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-xs text-blue-500"
+                aria-hidden="true"></i>Feature two</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-xs text-blue-500"
+                aria-hidden="true"></i>Feature three</li>
+          </ul>
+        </div>
+        <div class="overflow-hidden rounded-3xl">
+          <img src="assets/img/hero1.webp" alt="Student learning on a laptop" class="min-h-72 w-full object-cover">
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Partners -->
+    <section class="relative z-10 w-full" aria-label="Partners">
+      <div class="mx-auto mt-[20px] mb-6 max-w-6xl px-5">
+        <div
+          class="flex flex-wrap items-center justify-around gap-8 rounded-xl bg-white px-8 py-10 shadow-[0_10px_40px_rgba(15,23,42,0.08)] [&_img]:h-10 [&_img]:w-auto [&_img]:max-w-full [&_img]:object-contain [&_img]:grayscale [&_img]:opacity-60 ">
+          <img src="assets/img/partner-1.png" alt="BrightPath" class="hover:grayscale-0 hover:opacity-100">
+          <img src="assets/img/partner-2.png" alt="SkillNest" class="hover:grayscale-0 hover:opacity-100">
+          <img src="assets/img/partner-3.png" alt="LearnLoop" class="hover:grayscale-0 hover:opacity-100">
+          <img src="assets/img/partner-4.png" alt="NovaClass" class="hover:grayscale-0 hover:opacity-100">
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="w-full bg-white py-16">
+      <div class="mx-auto max-w-6xl px-5">
+        <h2 class="text-center text-3xl font-bold tracking-tight">How It Works</h2>
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <article
+            class="rounded-2xl border border-sky-100 bg-sky-50 p-6 text-center shadow-sm transition hover:shadow-lg">
+            <img src="assets/img/icon-1.png" alt="" class="mx-auto h-12 w-12">
+            <h3 class="mt-4 font-semibold">Set Your Plan</h3>
+            <p class="mt-2 text-sm text-slate-600">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </article>
+          <article
+            class="rounded-2xl border border-amber-100 bg-amber-50 p-6 text-center shadow-sm transition hover:shadow-lg">
+            <img src="assets/img/icon-2.png" alt="" class="mx-auto h-12 w-12">
+            <h3 class="mt-4 font-semibold">Find Your Course</h3>
+            <p class="mt-2 text-sm text-slate-600">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </article>
+          <article
+            class="rounded-2xl border border-violet-100 bg-violet-50 p-6 text-center shadow-sm transition hover:shadow-lg">
+            <img src="assets/img/icon-3.png" alt="" class="mx-auto h-12 w-12">
+            <h3 class="mt-4 font-semibold">Book Your Seat</h3>
+            <p class="mt-2 text-sm text-slate-600">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </article>
+          <article
+            class="rounded-2xl border border-rose-100 bg-rose-50 p-6 text-center shadow-sm transition hover:shadow-lg">
+            <img src="assets/img/icon-4.png" alt="" class="mx-auto h-12 w-12">
+            <h3 class="mt-4 font-semibold">Get Certificate</h3>
+            <p class="mt-2 text-sm text-slate-600">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="w-full">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 py-16 md:grid-cols-2">
+        <div class="overflow-hidden rounded-3xl bg-sky-50">
+          <img src="assets/img/aboutimg.jpg" alt="Student using a tablet" class="min-h-72 w-full object-cover">
+        </div>
+        <div>
+          <h2 class="text-3xl font-bold tracking-tight">Learning Open to Everyone</h2>
+          <p class="mt-4 text-slate-600">Describe why students should choose you.</p>
+          <ul class="my-6 grid list-inside list-disc grid-cols-2 gap-3 text-sm marker:text-blue-500">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-xs text-blue-500"
+                aria-hidden="true"></i>Benefit one</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-xs text-blue-500"
+                aria-hidden="true"></i>Benefit three</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-xs text-blue-500"
+                aria-hidden="true"></i>Benefit three</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-xs text-blue-500"
+                aria-hidden="true"></i>Benefit three</li>
+          </ul>
+          <a href="#"
+            class="inline-block rounded-full bg-blue-500 px-6 py-3 font-semibold text-white transition hover:bg-blue-600">Get
+            Started</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" class="w-full">
+      <div class="mx-auto max-w-6xl px-5 py-16">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 class="text-3xl font-bold tracking-tight">Latest Courses</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br> Ullam cumque tenetur incidunt officia
+              molestiae minim</p>
+          </div>
+          <a href="#"
+            class="inline-block rounded-full bg-blue-500 px-6 py-3 font-semibold text-white transition hover:bg-blue-600">View
+            More</a>
+        </div>
+        <div class="mt-8 grid gap-6 md:grid-cols-3">
+          <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:shadow-lg">
+            <img src="assets/img/course-1.jpeg" alt="Course 1" class="h-44 w-full bg-slate-100 object-cover">
+            <div class="p-6">
+              <span class="text-xs font-semibold uppercase text-blue-500">UI/UX Course</span>
+              <h3 class="mt-2 font-semibold">Lorem, ipsum dolor sit amet </h3>
+              <p class="mt-3 text-sm text-slate-500">1hr 20minutes - 14 lessons</p>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:shadow-lg">
+            <img src="assets/img/course-2.jpg" alt="Course 2" class="h-44 w-full bg-slate-100 object-cover">
+            <div class="p-6">
+              <span class="text-xs font-semibold uppercase text-blue-500">Python Coding</span>
+              <h3 class="mt-2 font-semibold">Lorem, ipsum dolor sit amet</h3>
+              <p class="mt-3 text-sm text-slate-500">1hr 20minutes - 14 lessons</p>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:shadow-lg">
+            <img src="assets/img/course-3.jpg" alt="Course 3" class="h-44 w-full bg-slate-100 object-cover">
+            <div class="p-6">
+              <span class="text-xs font-semibold uppercase text-blue-500">Digital Marketing</span>
+              <h3 class="mt-2 font-semibold">Lorem, ipsum dolor sit amet</h3>
+              <p class="mt-3 text-sm text-slate-500">1hr 20minutes - 14 lessons</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="w-full">
+      <div class="mx-auto max-w-6xl px-5 py-16">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <h2 class="text-3xl font-bold tracking-tight">What our Client <br>are saying</h2>
+          <div class="flex gap-2">
+            <button type="button" aria-label="Previous"
+              class="h-10 w-10 rounded-full border border-slate-300 hover:bg-slate-400">&lsaquo;</button>
+            <button type="button" aria-label="Next"
+              class="h-10 w-10 rounded-full border border-slate-300 hover:bg-slate-400">&rsaquo;</button>
+          </div>
+        </div>
+        <div class="mt-8 grid gap-6 md:grid-cols-2">
+          <!-- Add real student reviews here -->
+          <figure class="relative rounded-2xl border border-slate-200 bg-white p-6 transition hover:shadow-lg">
+            <figcaption>
+              <img src="assets/img/user-1.jpg" alt="" class="mb-2 h-12 w-12 rounded-full">
+              <strong class="block">John</strong>
+              <span class="block text-sm text-slate-500">UK</span>
+              <i class="fa-solid fa-quote-right absolute right-5 top-3 text-3xl text-amber-400" aria-hidden="true"></i>
+            </figcaption>
+            <blockquote class="mt-4 text-slate-600">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ab vitae
+              odio perferendis iusto ducimus ea fugit quos numquam, quaerat, et, voluptatem repellendus tenetur fugiat
+              placeat. Est laudantium reiciendis voluptates sit.</blockquote>
+          </figure>
+          <figure class="relative rounded-2xl border border-slate-200 bg-white p-6 transition hover:shadow-lg">
+            <figcaption>
+              <img src="assets/img/user-2.jpg" alt="" class="mb-2 h-12 w-12 rounded-full">
+              <strong class="block">Hamna</strong>
+              <span class="block text-sm text-slate-500">Pottuvil</span>
+              <i class="fa-solid fa-quote-right absolute right-5 top-3 text-3xl text-amber-400" aria-hidden="true"></i>
+            </figcaption>
+            <blockquote class="mt-4 text-slate-600">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa
+              maxime alias dolore harum illo quibusdam velit minima, ex repellat laborum blanditiis facere laudantium
+              doloremque quisquam possimus sit? Laboriosam, reprehenderit dolorum?</blockquote>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="my-16 w-full bg-white">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="relative px-5 py-8 text-center text-white md:py-10 lg:py-14">
+          <svg class="absolute inset-0 h-full w-full text-blue-500" viewBox="0 0 1000 340"
+            preserveAspectRatio="none" fill="currentColor" aria-hidden="true">
+            <path
+              d="M40 12 Q 500 -6 960 12 Q 1000 14 1000 50 L 1000 280 Q 1000 316 960 318 L 500 340 L 40 318 Q 0 316 0 280 L 0 50 Q 0 14 40 12 Z" />
+          </svg>
+          <div class="relative">
+            <h2 class="text-xl font-bold tracking-tight md:text-2xl lg:text-3xl">Join Our Newsletter</h2>
+            <p class="mt-2 text-sm text-sky-100">Get updates about new courses.</p>
+            <form class="mx-auto mt-5 flex w-full max-w-md items-center rounded-full bg-white p-1 md:max-w-sm lg:max-w-md">
+              <label for="email" hidden>Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required
+                class="min-w-0 flex-1 rounded-full bg-transparent px-4 py-2 text-sm text-slate-900 outline-none placeholder:text-slate-400">
+              <button type="submit"
+                class="shrink-0 rounded-full bg-amber-400 px-5 py-2 text-sm font-semibold text-slate-900 transition hover:bg-amber-300">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="w-full bg-white">
+    <div class="mx-auto grid max-w-6xl gap-8 px-5 py-12 text-sm text-slate-500 sm:grid-cols-2 md:grid-cols-4">
+      <div>
+        <a href="#" class="text-2xl font-extrabold text-blue-500 ">Edu<span class="text-amber-400">Com</span></a>
+        <p class="my-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis molestiae iste non impedit rerum offi.</p>
+        <div class="flex gap-3">
+          <a href="#" class="hover:text-blue-600"><i class="fa-brands fa-facebook text-blue-600"></i></a>
+          <a href="#" class="hover:text-blue-600"><i class="fa-brands fa-square-twitter text-blue-600"></i></a>
+          <a href="#" class="hover:text-blue-600"><i class="fa-brands fa-youtube text-blue-600"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-base font-semibold text-slate-900">Programs</h4>
+        <ul class="mt-2 space-y-2">
+          <li><a href="#" class="hover:text-blue-600">Modules</a></li>
+          <li><a href="#" class="hover:text-blue-600">Partnership</a></li>
+          <li><a href="#" class="hover:text-blue-600">Events</a></li>
+          <li><a href="#" class="hover:text-blue-600">Events</a></li>
+          <li><a href="#" class="hover:text-blue-600">Events</a></li>
+
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-base font-semibold text-slate-900">About</h4>
+        <ul class="mt-2 space-y-2">
+          <li><a href="#" class="hover:text-blue-600">Our Company</a></li>
+          <li><a href="#" class="hover:text-blue-600">Careers</a></li>
+          <li><a href="#" class="hover:text-blue-600">Social Impact</a></li>
+          <li><a href="#" class="hover:text-blue-600">Social Impact</a></li>
+          <li><a href="#" class="hover:text-blue-600">Social Impact</a></li>
+
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-base font-semibold text-slate-900">Resources</h4>
+        <ul class="mt-2 space-y-2">
+          <li><a href="#" class="hover:text-blue-600">Contact</a></li>
+          <li><a href="#" class="hover:text-blue-600">Feedback</a></li>
+          <li><a href="#" class="hover:text-blue-600">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-blue-600">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-blue-600">Privacy Policy</a></li>
+
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+    const icon = menuBtn.querySelector('i');
+
+    function setMenu(open) {
+      menu.classList.toggle('hidden', !open);
+      menu.classList.toggle('flex', open);
+      icon.classList.toggle('fa-bars', !open);
+      icon.classList.toggle('fa-xmark', open);
+      menuBtn.setAttribute('aria-expanded', open);
+    }
+
+    menuBtn.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
+    menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+  </script>
+
+</body>
+
+</html>
